@@ -6,41 +6,7 @@ Last-Mile Delivery Tracker is an enterprise-grade, full-stack urban logistics op
 
 ---
 
-## 📑 Table of Contents
 
-- [1. Quick Start \& Setup Guide](#1-quick-start--setup-guide)
-- [2. Environment Configuration (`.env.example`)](#2-environment-configuration-envexample)
-- [3. Rate Calculation Engine \& Business Logic](#3-rate-calculation-engine--business-logic)
-  - [Volumetric \& Chargeable Weight Formula](#volumetric--chargeable-weight-formula)
-  - [Step-by-Step Price Computation Flow](#step-by-step-price-computation-flow)
-  - [Configurable Tariff Rate Cards (B2C \& B2B)](#configurable-tariff-rate-cards-b2c--b2b)
-  - [Worked Numerical Examples](#worked-numerical-examples)
-- [4. Complete Database Design \& Schemas](#4-complete-database-design--schemas)
-  - [Entity-Relationship Diagram](#entity-relationship-diagram)
-  - [Detailed Schema Field Reference](#detailed-schema-field-reference)
-- [5. Complete REST API Documentation](#5-complete-rest-api-documentation)
-  - [API Endpoints Overview](#api-endpoints-overview)
-  - [Detailed Request \& Response Examples](#detailed-request--response-examples)
-- [6. System Architecture](#6-system-architecture)
-- [7. Zone Detection \& Geographic Mapping](#7-zone-detection--geographic-mapping)
-- [8. Agent Assignment \& Proximity Dispatch Engine](#8-agent-assignment--proximity-dispatch-engine)
-- [9. Order Lifecycle State Machine](#9-order-lifecycle-state-machine)
-- [10. Immutable Tracking History](#10-immutable-tracking-history)
-- [11. Failed Delivery \& Reschedule Flow](#11-failed-delivery--reschedule-flow)
-- [12. Key Features by Role](#12-key-features-by-role)
-- [13. Technology Stack](#13-technology-stack)
-- [14. Project Structure](#14-project-structure)
-- [15. Demo Accounts \& Role Switcher](#15-demo-accounts--role-switcher)
-- [16. Deployment Guide](#16-deployment-guide)
-- [17. UI \& Workflow Screenshots](#17-ui--workflow-screenshots)
-- [18. Testing Strategy \& Verification Matrix](#18-testing-strategy--verification-matrix)
-- [19. Security, Data Integrity \& Error Handling](#19-security-data-integrity--error-handling)
-- [20. Evaluation-Relevant Engineering Decisions](#20-evaluation-relevant-engineering-decisions)
-- [21. System Design Summary](#21-system-design-summary)
-- [22. Roadmap \& Contributing](#22-roadmap--contributing)
-- [23. License](#23-license)
-
----
 
 ## 1. Quick Start & Setup Guide
 

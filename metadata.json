@@ -1,0 +1,6 @@
+{
+  "name": "Last-Mile Delivery Tracker",
+  "description": "Production-grade logistics and last-mile delivery tracking platform for customers, delivery agents, and operations managers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
